@@ -1,0 +1,24 @@
+# Local credentials and environment configuration
+/config/private/
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+!.env.example
+
+# Conversations, personal memory, and transferred files
+/memory/log/
+/memory/files/
+/memory/details/
+/memory/memory.md
+/memory/attention.md
+
+# Python environments and caches
+/.venv_agent_anywhere/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

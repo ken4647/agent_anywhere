@@ -1,0 +1,12 @@
+{
+  "workspace": ".",
+  "backend": "codex",
+  "codex": "codex",
+  "pi": "pi",
+  "execution_timeout_seconds": 600,
+  "attachment_limit_mib": 25,
+  "heartbeat_interval_seconds": 3600,
+  "heartbeat_backend": null,
+  "heartbeat_prompt": "Review the current workspace and outstanding tasks. Provide a short summary. Do not modify files or disclose sensitive information.",
+  "proxy": null
+}
